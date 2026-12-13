@@ -6,7 +6,7 @@
   <link href="https://socod.github.io/atom.xml" rel="self"/>
   
   <link href="https://socod.github.io/"/>
-  <updated>2025-02-16T05:59:17.000Z</updated>
+  <updated>2026-12-13T07:30:01.000Z</updated>
   <id>https://socod.github.io/</id>
   
   <author>
@@ -15,6 +15,27 @@
   </author>
   
   <generator uri="https://hexo.io/">Hexo</generator>
+  
+  <entry>
+    <title>理解OS加载</title>
+    <link href="https://socod.github.io/2026/12/c9c39d688001/"/>
+    <id>https://socod.github.io/2026/12/c9c39d688001/</id>
+    <published>2026-12-13T07:30:01.000Z</published>
+    <updated>2026-12-13T07:30:01.000Z</updated>
+    
+    
+    <summary type="html">参考littleos开源项目，实践OS加载和启动</summary>
+    
+    
+    
+    <category term="linux" scheme="https://socod.github.io/categories/linux/"/>
+    
+    
+    <category term="linux" scheme="https://socod.github.io/tags/linux/"/>
+    
+    <category term="os" scheme="https://socod.github.io/tags/os/"/>
+    
+  </entry>
   
   <entry>
     <title>virtio device &amp; virtio driver</title>
